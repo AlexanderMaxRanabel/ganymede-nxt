@@ -1,0 +1,12 @@
+[package]
+name = "ganymede-nextgen"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow = "1.0.98"
+crossterm = "0.29.0"
+germ = { version = "0.4.7", features = ["blocking", "example-gemtext", "macros", "quick", "request"] }
+ratatui = "0.29.0"
+tokio = { version = "1.45.1", features = ["full"] }
+url = "2.5.4"
